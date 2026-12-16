@@ -1,0 +1,98 @@
+/* ==========================================================================
+   KOVA STUDIO — 3-Layer Design Token Spine
+   Soft Typography: TeX Gyre Termes (Display) + Montserrat (Body)
+   Themes: raw-oat (default), sage-linen, charcoal-wool
+   ========================================================================== */
+
+:root {
+  --font-display: 'TeX Gyre Termes', 'Georgia', serif;
+  --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.76rem;
+  --text-sm: 0.87rem;
+  --text-base: 0.98rem;
+  --text-lg: 1.12rem;
+  --text-xl: clamp(1.3rem, 1.8vw, 1.56rem);
+  --text-2xl: clamp(1.78rem, 2.7vw, 2.38rem);
+  --text-3xl: clamp(2.22rem, 4.1vw, 3.42rem);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --ease-loom: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-fast: 180ms;
+  --dur-med: 360ms;
+  --dur-slow: 740ms;
+
+  --container-max: 1220px;
+}
+
+/* Theme 1: Raw Oat (Default Warm Textile Light) */
+:root,
+[data-theme="raw-oat"] {
+  --bg: #F6F2EB;
+  --bg-alt: #EDE7DD;
+  --surface: #FCF9F4;
+  --surface-muted: #EBE4D8;
+  --fg: #262320;
+  --fg-muted: #5C554D;
+  --fg-subtle: #80776D;
+  --border: rgba(38, 35, 32, 0.11);
+  --border-strong: rgba(38, 35, 32, 0.22);
+  --accent: #8C6A4A;
+  --accent-hover: #735539;
+  --accent-soft: rgba(140, 106, 74, 0.12);
+  --accent-fg: #FCF9F4;
+  --secondary: #5B6B5A;
+  --secondary-soft: rgba(91, 107, 90, 0.14);
+  --shadow-soft: 0 14px 36px rgba(38, 35, 32, 0.06);
+  --shadow-card: 0 8px 22px rgba(38, 35, 32, 0.05);
+  --focus-ring: 0 0 0 3px rgba(140, 106, 74, 0.34);
+}
+
+/* Theme 2: Sage Linen (Washed Botanical Light) */
+[data-theme="sage-linen"] {
+  --bg: #EEF1EC;
+  --bg-alt: #E4E9E1;
+  --surface: #F9FBF7;
+  --surface-muted: #E1E7DE;
+  --fg: #212822;
+  --fg-muted: #4D594F;
+  --fg-subtle: #6E7D70;
+  --border: rgba(33, 40, 34, 0.11);
+  --border-strong: rgba(33, 40, 34, 0.22);
+  --accent: #4D6352;
+  --accent-hover: #3D5042;
+  --accent-soft: rgba(77, 99, 82, 0.13);
+  --accent-fg: #F9FBF7;
+  --secondary: #8C6A4A;
+  --secondary-soft: rgba(140, 106, 74, 0.13);
+  --shadow-soft: 0 14px 36px rgba(33, 40, 34, 0.06);
+  --shadow-card: 0 8px 22px rgba(33, 40, 34, 0.05);
+  --focus-ring: 0 0 0 3px rgba(77, 99, 82, 0.34);
+}
+
+/* Theme 3: Charcoal Wool (Soft Loom Dark) */
+[data-theme="charcoal-wool"] {
+  --bg: #1B1A18;
+  --bg-alt: #23211E;
+  --surface: #262420;
+  --surface-muted: #302D28;
+  --fg: #EFEAE1;
+  --fg-muted: #C5BDB2;
+  --fg-subtle: #9C9387;
+  --border: rgba(239, 234, 225, 0.11);
+  --border-strong: rgba(239, 234, 225, 0.22);
+  --accent: #CCA67C;
+  --accent-hover: #DAB993;
+  --accent-soft: rgba(204, 166, 124, 0.16);
+  --accent-fg: #1B1A18;
+  --secondary: #90A893;
+  --secondary-soft: rgba(144, 168, 147, 0.16);
+  --shadow-soft: 0 18px 44px rgba(0, 0, 0, 0.36);
+  --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.28);
+  --focus-ring: 0 0 0 3px rgba(204, 166, 124, 0.4);
+}
